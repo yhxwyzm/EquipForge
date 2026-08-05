@@ -1,0 +1,32 @@
+name: Design proposal
+description: Discuss a new public abstraction or package boundary
+title: "[Design]: "
+labels: [design]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: General problem
+      description: Which repeated equipment-software problem should the framework solve?
+    validations:
+      required: true
+  - type: textarea
+    id: usecases
+    attributes:
+      label: Independent use cases
+      description: Describe at least two realistic equipment use cases that support the abstraction.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Proposed boundary
+      description: What belongs in the framework, and what remains equipment- or vendor-specific?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: true
